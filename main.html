@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Tampilkan Foto</title>
+    <style>
+        #foto {
+            display: none; /* awalnya disembunyikan */
+            margin-top: 20px;
+            max-width: 300px;
+        }
+    </style>
+</head>
+<body>
+    <h2>Tailaso mu</h2>
+    <button onclick="tampilkanFoto()">Klik untuk Lihat Foto</button>
+    
+    <!-- Ganti link gambar sesuai kebutuhan -->
+    <img id="foto" src="https://i.pinimg.com/474x/da/cb/22/dacb2211538142df6e665c8042686043.jpg">
+    <script>
+        function tampilkanFoto() {
+            document.getElementById("foto").style.display = "block";
+        }
+    </script>
+</body>
+</html>
